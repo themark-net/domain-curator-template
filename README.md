@@ -45,4 +45,4 @@ You want to spin up a new high-signal catalog for *any* domain (biohacking, real
 
 ## License / Contribution
 
-MIT or your choice. See CONTRIBUTING.md. The goal is a clean, auditable template that stays close to the proven Dolios and sysadmin-tools implementation.
+Apache-2.0 (see `LICENSE` and `NOTICE`). See CONTRIBUTING.md. The goal is a clean, auditable template that stays close to the proven Dolios and sysadmin-tools implementation.
